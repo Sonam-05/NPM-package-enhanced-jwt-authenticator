@@ -1,0 +1,24 @@
+{
+  "name": "enhanced-jwt-authenticator",
+  "version": "1.0.2",
+  "description": "Enhanced JWT Authenticator",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "verify": "node verify.js"
+  },
+  "keywords": [
+    "jwt",
+    "authenticator",
+    "enhanced",
+    "nodejs",
+    "authentication",
+    "enhanced-jwt-authenticator"
+  ],
+  "author": "Sonam Dangi",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.3"
+  }
+}
